@@ -1034,6 +1034,83 @@ export default function Page() {
           </div>
         </section>
 
+        {/* ====== PROMO VIDEO SCRIPT ====== */}
+        <section className='promo-script' id='promo' data-od-id='promo-script'>
+          <div className='container'>
+            <div className='sec-rule'>
+              <span className='roman'>VIII.</span>
+              <span className='meta-grp'>
+                <span>Promo · Video Script</span>
+                <span className='dot-mark'>•</span>
+                <span>35 detik · 3 babak</span>
+              </span>
+              <span>008 / 008</span>
+            </div>
+            <div className='promo-grid'>
+              <div className='promo-copy' data-reveal>
+                <span className='label'>
+                  Promo Video <span className='ix'>· Nº 08</span>
+                </span>
+                <h2 className='display' style={{ marginTop: 30 }}>
+                  Capek cari <em>solusi desain</em> tapi nggak ketemu?
+                  <span className='dot'>🤔</span>
+                </h2>
+                <p className='lead'>
+                  Kenalin, ini <b>Open Design</b> — solusi praktis buat kamu
+                  yang mau menghasilkan desain berkualitas tinggi dengan cepat.
+                  Dengan <b>31 skills siap pakai</b> dan{' '}
+                  <b>72 design systems portabel</b>, semua jadi lebih mudah!
+                </p>
+                <div className='promo-cta-row'>
+                  <a className='btn btn-primary' href={REPO_RELEASES} {...ext}>
+                    Cobain Sekarang 🚀
+                    <span className='arrow'>{arrowOut}</span>
+                  </a>
+                  <a className='btn btn-ghost' href={REPO} {...ext}>
+                    Klik untuk Order
+                    <span className='arrow'>{arrowPlus}</span>
+                  </a>
+                </div>
+              </div>
+              <div className='promo-acts' data-reveal='right'>
+                {[
+                  {
+                    time: '0:00–0:05',
+                    act: 'Opening',
+                    icon: '🎬',
+                    note: 'Close-up produk / senyum ke kamera',
+                    line: '"Capek cari solusi masalah tapi nggak ketemu? 🤔"',
+                  },
+                  {
+                    time: '0:06–0:25',
+                    act: 'Middle',
+                    icon: '✨',
+                    note: 'Tampilkan produk sedang digunakan',
+                    line: '"Kenalin, ini Open Design — solusi praktis buat kamu yang mau menghasilkan desain berkualitas. Dengan 31 skills dan 72 design systems, semua jadi lebih mudah!"',
+                  },
+                  {
+                    time: '0:26–0:35',
+                    act: 'Closing',
+                    icon: '🚀',
+                    note: 'Tampilan logo + teks promo',
+                    line: '"Yuk, cobain sekarang dan rasakan bedanya! Klik link di bio untuk order hari ini 🚀"',
+                  },
+                ].map((act) => (
+                  <div className='promo-act' key={act.act} data-reveal>
+                    <div className='promo-act-header'>
+                      <span className='promo-icon'>{act.icon}</span>
+                      <span className='promo-time'>{act.time}</span>
+                      <span className='promo-act-label'>{act.act}</span>
+                    </div>
+                    <p className='promo-note'>{act.note}</p>
+                    <blockquote className='promo-line'>{act.line}</blockquote>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ====== FOOTER ====== */}
         <footer data-od-id='footer'>
           <div className='container'>

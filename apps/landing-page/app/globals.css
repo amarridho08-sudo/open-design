@@ -2052,3 +2052,122 @@ footer {
   .work-card { padding: 26px 22px; }
   .work-card.alt { padding: 24px 20px; }
 }
+
+/* ============================================================
+   PROMO VIDEO SCRIPT SECTION
+   ============================================================ */
+.promo-script {
+  padding: 100px 0 80px;
+  border-top: 1px solid var(--line);
+  background: var(--paper-warm);
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  margin-top: 56px;
+  align-items: start;
+}
+
+.promo-copy .display {
+  font-family: var(--serif);
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-top: 30px;
+}
+
+.promo-copy .lead {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-mute);
+  max-width: 480px;
+}
+
+.promo-cta-row {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+/* Acts column */
+.promo-acts {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.promo-act {
+  background: var(--bone);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 24px 28px;
+  position: relative;
+}
+
+.promo-act-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.promo-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.promo-time {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--ink-faint);
+  letter-spacing: 0.04em;
+  background: var(--paper-dark);
+  padding: 2px 8px;
+  border-radius: 2px;
+}
+
+.promo-act-label {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--coral);
+}
+
+.promo-note {
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.promo-line {
+  font-family: var(--serif);
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  border-left: 3px solid var(--coral);
+  padding-left: 14px;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .promo-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .promo-script { padding: 64px 0 56px; }
+  .promo-act { padding: 18px 20px; }
+  .promo-cta-row { flex-direction: column; }
+}
